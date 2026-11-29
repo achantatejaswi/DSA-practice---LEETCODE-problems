@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0189-rotate-array](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0189-rotate-array) |
 | [0219-contains-duplicate-ii](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0228-summary-ranges) |
 | [0268-missing-number](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0268-missing-number) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0268-missing-number) |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0189-rotate-array](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0344-reverse-string) |
