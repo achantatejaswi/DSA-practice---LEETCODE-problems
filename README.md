@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0541-reverse-string-ii) |
 | [0922-sort-array-by-parity-ii](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0977-squares-of-a-sorted-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/0541-reverse-string-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/achantatejaswi/DSA-practice---LEETCODE-problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Queue
 |  |
 | ------- |
